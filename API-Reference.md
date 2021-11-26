@@ -10,11 +10,11 @@ A bot is used to create commands and connect to Discord.
 
 #### `token`
 
-**Type:** typings.AnyStr
+**Type:** typings.AnyStr  <!---->
 **Description:** The token from the bot in the Discord Developer Dashboard.
 
 #### `verbose`
 
-**Type:** bool
-**Default:** False
+**Type:** bool  <!---->
+**Default:** False  <!---->
 **Description:** Provide extra information on every step.
