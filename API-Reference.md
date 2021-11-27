@@ -22,15 +22,12 @@ A bot is used to create commands and connect to Discord.
 
 **Description:** Provide extra information on every step.
 
-# Context/Objects
-
-The context/objects part of the API reference shows adjusted context/objects from Hikari.
-
-Hikari Duck adds the `say`, `send`, and `reply` features to certain objects.
+# Context
 
 ## Command Context
 
 Item | Description | Returns
 ---- | ----------- | -------
-`app` | App instance for this application. | `RESTAware`
-`author` | User that sent the message. | `User`
+`send` | Send a message. | Message
+`reply` | Reply to the user. | Message
+`say` | Send normally or reply based on the `reply` argument of the bot class. | Message
