@@ -31,7 +31,6 @@ Hikari Duck adds the `say`, `send`, and `reply` features to certain objects.
 ## Command Context
 
 Item | Description | Returns
-----------------------------
+---- | ----------- | -------
 `app` | App instance for this application. | `RESTAware`
 `author` | User that sent the message. | `User`
-`user` | 
