@@ -1,3 +1,3 @@
-Welcome to the hikari-duck wiki!
+The Wiki is closed.
 
-This wiki holds documentation, guides, examples, and more.
+See https://duckari.rtfd.io
