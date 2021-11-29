@@ -1,3 +1,11 @@
+The Wiki is closed.
+
+See https://duckari.rtfd.io
+
+
+***
+
+
 # Duck
 
 Duck provides everything you will need to run a basic bot.
